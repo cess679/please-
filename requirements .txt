@@ -1,0 +1,10 @@
+aiohttp
+pyrogram
+tgcrypto
+requests
+cloudscraper
+colorama
+rich
+pycryptodome
+flask
+gunicorn
